@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flightpost: Privacy policy</title>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Privacy policy</h1>
+    <p>Flightpost for iPhone and Mac</p>
+  </header>
+
+  <p>Effective December 11, 2026. Flightpost is a flight tracker for iPhone and Mac. It has no
+  accounts, no analytics, no ads and no tracking. The developer runs no server and receives none of
+  your data.</p>
+
+  <h2>Where your data is kept</h2>
+  <p>Your flights stay on your devices. If you use iCloud, they also sync through your own iCloud
+  account, which Apple stores under its own privacy policy. The developer can&rsquo;t see anything in
+  your iCloud.</p>
+  <ul>
+    <li><strong>Flights</strong>, with your edits, trips, seats, booking codes and notes, and the list
+    of your devices (each one&rsquo;s name, such as your Mac&rsquo;s computer name, its type and when it
+    was last seen), are kept in your private iCloud database.</li>
+    <li><strong>Settings</strong>, and how many flight data lookups you&rsquo;ve used this month, are
+    kept in iCloud key-value storage.</li>
+    <li><strong>Flight data keys</strong> you enter are kept in your iCloud Keychain.</li>
+    <li>A few working details, such as which alerts were already shown and when to leave for the
+    airport, stay on the device.</li>
+  </ul>
+  <p>Without iCloud, everything stays on the device.</p>
+
+  <h2>Services the app contacts</h2>
+  <p>To look up and follow your flights, the app asks these services directly from your device:</p>
+  <table>
+    <thead><tr><th>Service</th><th>What it receives</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>adsbdb.com</td><td>The flight&rsquo;s callsign, such as UAL1734</td><td>The route for a flight number</td></tr>
+      <tr><td>adsb.lol</td><td>The flight&rsquo;s callsign or the aircraft&rsquo;s transponder code</td><td>The plane&rsquo;s live position, altitude and speed</td></tr>
+      <tr><td>Open-Meteo</td><td>The arrival airport&rsquo;s map coordinates</td><td>The weather forecast for when you land</td></tr>
+      <tr><td>FlightAware AeroAPI, only if you add a key</td><td>Flight number, airline, dates and your key</td><td>Schedules, gates, delays and the inbound plane</td></tr>
+      <tr><td>AeroDataBox on RapidAPI, only if you add a key</td><td>Flight number, date and your key</td><td>Schedules, gates, delays and baggage belts</td></tr>
+    </tbody>
+  </table>
+  <p>These services see each request and your device&rsquo;s IP address, and handle them under their
+  own privacy policies. The app doesn&rsquo;t send your name, email address or any device identifier.
+  If you add a key, the provider knows the requests come from your account with them.</p>
+  <p>The app also uses Apple services: Apple Maps for maps and drive times, iCloud for sync, and
+  Apple&rsquo;s notification service so your devices learn about iCloud changes.</p>
+
+  <h2>Location</h2>
+  <p>Location is optional. If you allow it, the app uses your current location only to work out the
+  drive time to the airport, so it can tell you when to leave. Your location goes only to Apple Maps
+  for that estimate. The app doesn&rsquo;t store it or send it anywhere else. Without it, the app
+  uses the lead time you set in Settings.</p>
+
+  <h2>Calendar</h2>
+  <p>Calendar access is optional. To add your flights to your calendar, the app asks for write-only
+  access, which can&rsquo;t read your calendar. The events go to your default calendar and sync like
+  your other events.</p>
+  <p>The app asks for full access only when you choose Find flights in my calendar in Settings, or
+  Import from Calendar when adding a flight. It then reads the titles, locations and notes of your
+  events on the device to find flight numbers. Event details don&rsquo;t leave the device. Only the
+  flights you choose to add are looked up, as described above. If you&rsquo;ve given full access, the
+  app also uses it to keep the events it added up to date, and removes an event when you delete its
+  flight.</p>
+
+  <h2>Camera and photos</h2>
+  <p>Both are optional. The app reads the barcode on a boarding pass on the device, from the camera
+  or from a picture or file you choose. It sees only the pictures you pick. It keeps the flight, date,
+  seat, cabin and booking code. Your name in the barcode isn&rsquo;t saved or sent.</p>
+
+  <h2>Notifications</h2>
+  <p>Flight alerts and reminders are created on your device. There is no push server.</p>
+
+  <h2>Children</h2>
+  <p>Flightpost isn&rsquo;t directed at children, and it collects no personal information from
+  anyone.</p>
+
+  <h2 id="deleting">Deleting your data</h2>
+  <ul>
+    <li>Delete a flight in the app. With iCloud, it&rsquo;s deleted on all your devices.</li>
+    <li>Remove a flight data key in Settings &gt; Flight data &gt; Remove. Do this before deleting the
+    app: the Keychain keeps keys after the app is gone.</li>
+    <li>On iPhone, deleting the app removes the rest of what&rsquo;s stored on it.</li>
+    <li>To remove the app&rsquo;s data from iCloud: on iPhone, open Settings &gt; [your name] &gt;
+    iCloud &gt; Manage Storage, choose Flightpost, and delete its data. On a Mac, open System Settings
+    &gt; [your name] &gt; iCloud &gt; Manage.</li>
+    <li>Calendar events the app added stay in your calendar until you delete them, unless you gave
+    full calendar access and delete the flight in the app.</li>
+  </ul>
+
+  <h2>Changes and questions</h2>
+  <p>If this policy changes, the new version is posted on this page with a new effective date. For
+  questions, email <a href="mailto:daxxct@gmail.com">daxxct@gmail.com</a> or see
+  <a href="../support/">Support</a>.</p>
+
+  <footer>
+    <p>Last updated December 11, 2026. <a href="../../">All apps</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flightpost: Support</title>
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Support</h1>
+    <p>Flightpost for iPhone and Mac</p>
+  </header>
+
+  <p>Questions, problems or ideas: email <a href="mailto:daxxct@gmail.com">daxxct@gmail.com</a>.
+  Please say which device you use and, for a flight problem, the flight number and date.</p>
+
+  <h2>Common questions</h2>
+
+  <h3>Do I need an account?</h3>
+  <p>No. There&rsquo;s no sign-up and no login. Your flights sync between your iPhone and Mac through
+  your own iCloud.</p>
+
+  <h3>Does it cost anything?</h3>
+  <p>No. Flightpost is free, with no ads and no in-app purchases.</p>
+
+  <h3>What works without a key?</h3>
+  <p>Out of the box the app uses free open data: the route for your flight number, the plane live on
+  the map with altitude and speed, takeoff and landing times from live tracking, the weather forecast
+  for when you land, when to leave for the airport, the Live Activity and widgets. You type the
+  scheduled times from your booking.</p>
+
+  <h3>What does a key add, and how do I get one?</h3>
+  <p>A key of your own from FlightAware AeroAPI or AeroDataBox adds scheduled times, gates, terminals,
+  delays and baggage belts. FlightAware also shows the plane flying in to operate your flight, and
+  alerts you if it runs late. In the app, open Settings &gt; Flight data and follow the link to sign
+  up with the provider, then paste the key, tap Save and tap Test.</p>
+
+  <h3>Will a key cost me money?</h3>
+  <p>Both providers have a free tier. AeroDataBox&rsquo;s Basic plan on RapidAPI is free with a
+  monthly limit. FlightAware&rsquo;s Personal tier includes a monthly usage allowance at no charge and
+  charges for lookups past it. The app spaces out its checks to stay inside free plans, and Settings
+  shows how many lookups you&rsquo;ve used this month, with a warning when you&rsquo;re close to
+  FlightAware&rsquo;s allowance.</p>
+
+  <h3>Why isn&rsquo;t my plane on the map?</h3>
+  <p>Without a key, live positions come from volunteers&rsquo; ADS-B receivers. The plane shows up
+  once it&rsquo;s flying within their range. Coverage is thinner over oceans and in some regions, and
+  there&rsquo;s no position before the flight leaves. Flights found with a FlightAware key show
+  FlightAware&rsquo;s data only, as FlightAware&rsquo;s terms require.</p>
+
+  <h3>Why don&rsquo;t I see gates or delays?</h3>
+  <p>Gates, delays and baggage belts need a key from FlightAware or AeroDataBox. Without one, you can
+  type them in yourself from the flight&rsquo;s page.</p>
+
+  <h3>Why did an alert come late?</h3>
+  <p>The app refreshes your flights on your device. While it&rsquo;s closed, iOS decides how often it
+  can refresh in the background. Tapping Refresh checks right away. Opening the app checks the
+  flights that are due.</p>
+
+  <h3>My flights don&rsquo;t sync between my iPhone and Mac.</h3>
+  <p>Sign in to iCloud with the same Apple Account on both. The top of Settings in the app shows
+  whether iCloud sync is on and when it last synced.</p>
+
+  <h3>The Live Activity doesn&rsquo;t show.</h3>
+  <p>Check that Live Activities are allowed for Flightpost in the iOS Settings app, that Live
+  Activities and Dynamic Island is on in the app&rsquo;s Settings, and that Show Live Activity is on
+  in the flight&rsquo;s menu. It starts about three hours before departure, earlier if you need to
+  leave for the airport sooner, and needs the flight&rsquo;s departure time. It ends once you have
+  your bags.</p>
+
+  <h3>How can I try the app without a real flight?</h3>
+  <p>With no flights yet, tap Try sample flights. Or open Settings &gt; Your data &gt; Add sample
+  flights. Remove them with Remove sample flights.</p>
+
+  <h3>How do I delete my data?</h3>
+  <p>Delete flights in the app, and remove keys in Settings &gt; Flight data. To remove the
+  app&rsquo;s data from iCloud, see <a href="../privacy/#deleting">Deleting your data</a> in the
+  privacy policy.</p>
+
+  <h2>Data sources</h2>
+  <p>Airports, airlines and aircraft from <a href="https://openflights.org">OpenFlights</a>, and live
+  positions from <a href="https://adsb.lol">adsb.lol</a>, both under the
+  <a href="https://opendatacommons.org/licenses/odbl/">Open Database License</a>. Routes from
+  <a href="https://www.adsbdb.com">adsbdb.com</a>. Forecasts from
+  <a href="https://open-meteo.com">Open-Meteo.com</a> (CC BY 4.0). With your own key, flight data
+  from <a href="https://www.flightaware.com/commercial/aeroapi/">FlightAware AeroAPI</a> or
+  <a href="https://aerodatabox.com">AeroDataBox</a>.</p>
+  <p>The airport, airline and aircraft database inside the app is
+  <a href="../data/">offered here under the Open Database License</a>.</p>
+
+  <footer>
+    <p>Last updated December 11, 2026. <a href="../../">All apps</a></p>
+  </footer>
+</main>
+</body>
+</html>
